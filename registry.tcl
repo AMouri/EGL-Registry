@@ -809,4 +809,14 @@ extension EGL_EXT_swap_tearing_hint {
     flags       public
     filename extensions/EXT/EGL_EXT_swap_tearing_hint.txt
 }
-# Next free extension number: 159
+extension EGL_ANDROID_surface_attrib_blob {
+    number      159
+    flags       public
+    filename    extensions/ANDROID/EGL_ANDROID_surface_attrib_blob.txt
+}
+extension EGL_ANDROID_surface_smpte_st_209450_metadata {
+    number      160
+    flags       public
+    filename    extensions/ANDROID/EGL_ANDROID_surface_smpte_st_209450_metadata.txt
+}
+# Next free extension number: 161
